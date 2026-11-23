@@ -1,6 +1,6 @@
 # Student Performance Predictor
 
-🌐 **Live Demo:** [Open the Student Performance Predictor](PASTE-YOUR-STREAMLIT-LINK-HERE)
+🌐 **Live Demo:** [Open the Student Performance Predictor](https://student-performance-predictor-fblubxx2htargmj2tpaxjs.streamlit.app/)
 
 
 STUDENT PERFORMANCE PREDICTOR
