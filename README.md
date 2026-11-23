@@ -1,3 +1,8 @@
+# Student Performance Predictor
+
+🌐 **Live Demo:** [Open the Student Performance Predictor](PASTE-YOUR-STREAMLIT-LINK-HERE)
+
+
 STUDENT PERFORMANCE PREDICTOR
 
 A web-based application that predicts student academic outcomes using Logistic Regression. The application analyzes attendance, study hours, internal marks and assignment marks to estimate the probability of passing or failing.
